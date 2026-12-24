@@ -180,6 +180,11 @@ data class IvyCurrency(
                 name = "Tonchain",
                 isCrypto = true
             ),
+            IvyCurrency(
+                code = "XNO",
+                name = "Nano",
+                isCrypto = true
+            ),
         )
 
         fun getAvailable(): List<IvyCurrency> {
